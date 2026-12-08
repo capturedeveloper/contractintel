@@ -126,7 +126,11 @@ And one credential, either:
 
 - **OpenID Connect**, preferred, nothing long-lived stored: variables `AZURE_CLIENT_ID`,
   `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, with a federated credential on the app
-  registration scoped to this repository.
+  registration scoped to this repository. The deploy job runs in the `production`
+  environment, so the credential's subject is
+  `repo:capturedeveloper/contractintel:environment:production`. The subject names the
+  account, so renaming the account or the repository breaks sign-in until the credential is
+  edited to match. GitHub's URL redirect does not help here.
 - **A service principal**: secret `AZURE_CREDENTIALS`, the JSON from
   `az ad sp create-for-rbac --sdk-auth`.
 
