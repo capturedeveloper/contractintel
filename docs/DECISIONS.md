@@ -261,9 +261,10 @@ thing to move to the status document; if more loosely, company names could come 
 is open-source intelligence: FPDS is a public record, and the DACIS material is a commercial
 aggregation of public sources rather than anything Astrion is under an obligation to keep.
 
-`astriondeveloper/contractintel` is public. `docs/GITHUB_SETUP.md` had specified a private
-repository in the Astrion organisation, written before this was settled; where the two
-disagree, this entry is the later decision and it wins.
+`capturedeveloper/contractintel` is public. (The account was `astriondeveloper` until it
+was renamed in December 2026; GitHub redirects the old URL.) `docs/GITHUB_SETUP.md` had
+specified a private repository in the Astrion organisation, written before this was
+settled; where the two disagree, this entry is the later decision and it wins.
 
 **What does not change.** D11 stands in full, and for a different reason than secrecy. The
 seed files stay out of the repository, the image still does not bake them in, the fixtures

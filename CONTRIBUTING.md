@@ -6,7 +6,7 @@ built in.
 ## Getting a working database in five minutes
 
 ```bash
-git clone <repo-url> cie && cd cie
+git clone https://github.com/capturedeveloper/contractintel.git cie && cd cie
 cp .env.example .env
 docker compose up -d db          # PostgreSQL 16
 npm install
